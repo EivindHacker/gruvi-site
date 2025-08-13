@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://gruvi.no",
+  "homepage": "https://your-username.github.io/gruvi-site",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
